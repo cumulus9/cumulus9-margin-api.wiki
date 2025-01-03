@@ -1,13 +1,6 @@
-# Portfolio Payload Structure
+This document defines the required structure for the portfolio payload when interacting with our REST API. To ensure accurate processing, the payload must adhere strictly to the outlined specifications.
 
-This document outlines the required structure for the portfolio payload when interacting with our REST API. The payload must adhere to the specifications below to ensure proper processing.
-
-***
-
-
-## Payload Structure
-
-The payload is divided into four main portfolio types:
+The portfolio payload should be an array of JSON objects, each conforming to one of the predefined structures described below. A single portfolio payload can include multiple structures, provided every object in the array strictly matches one of the formats listed.
 
 
 ### 1. ETD (Exchange-Traded Derivatives)
