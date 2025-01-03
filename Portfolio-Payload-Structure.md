@@ -28,7 +28,6 @@ The portfolio payload should be an array of JSON objects, each conforming to one
 | `coupon_rate`      | Coupon rate of the instrument.             | Yes      |
 | `coupon_frequency` | Frequency of coupon payments.              | Yes      |
 | `notional`         | Notional value of the contract.            | Yes      |
-| `account_type`     | Type of trading account.                   | No       |
 
 
 ### 3. FI by CUSIP
@@ -38,11 +37,6 @@ The portfolio payload should be an array of JSON objects, each conforming to one
 | `account_code`     | Unique identifier for the trading account. | Yes      |
 | `cusip`            | CUSIP identifier for the instrument.       | Yes      |
 | `notional`         | Notional value of the instrument.          | Yes      |
-| `currency`         | Currency of the financial instrument.      | Yes      |
-| `contract_type`    | Type of fixed income contract.             | Yes      |
-| `maturity`         | Maturity date of the instrument.           | Yes      |
-| `coupon_rate`      | Coupon rate of the instrument.             | Yes      |
-| `coupon_frequency` | Frequency of coupon payments.              | No       |
 
 
 ### 4. CRIF (Common Risk Interchange Format)
