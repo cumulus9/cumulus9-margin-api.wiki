@@ -81,5 +81,3 @@ The payload is divided into four main portfolio types:
 1. **Mandatory Fields**: Ensure all fields marked as required are included in the payload.
 2. **Optional Fields**: Fields marked as not required can be omitted, but including them will provide more detail for better processing.
 3. **JSON Format**: The payload must be formatted as valid JSON.
-
-For further assistance or clarification, please contact our support team.
