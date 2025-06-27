@@ -2,7 +2,6 @@ This document defines the required structure for the portfolio payload when inte
 
 The portfolio payload should be an array of JSON objects, each conforming to one of the predefined structures described below. A single portfolio payload can include multiple structures, provided every object in the array strictly matches one of the formats listed.
 
-
 ### 1. ETD (Exchange-Traded Derivatives)
 
 | Key               | Description                                | Required |
@@ -16,7 +15,6 @@ The portfolio payload should be an array of JSON objects, each conforming to one
 | `net_position`    | Net position of the contract.              | Yes      |
 | `account_type`    | Type of trading account.                   | No       |
 
-
 ### 2. FI (Fixed Income)
 
 | Key                | Description                                | Required |
@@ -29,15 +27,13 @@ The portfolio payload should be an array of JSON objects, each conforming to one
 | `coupon_frequency` | Frequency of coupon payments.              | Yes      |
 | `notional`         | Notional value of the contract.            | Yes      |
 
-
 ### 3. FI by CUSIP
 
-| Key                | Description                                | Required |
-| ------------------ | ------------------------------------------ | -------- |
-| `account_code`     | Unique identifier for the trading account. | Yes      |
-| `cusip`            | CUSIP identifier for the instrument.       | Yes      |
-| `notional`         | Notional value of the instrument.          | Yes      |
-
+| Key            | Description                                | Required |
+| -------------- | ------------------------------------------ | -------- |
+| `account_code` | Unique identifier for the trading account. | Yes      |
+| `cusip`        | CUSIP identifier for the instrument.       | Yes      |
+| `notional`     | Notional value of the instrument.          | Yes      |
 
 ### 4. CRIF (Common Risk Interchange Format)
 
@@ -60,8 +56,17 @@ The portfolio payload should be an array of JSON objects, each conforming to one
 | `amount_currency`     | Currency for the specified amount.         | No       |
 | `amount_usd`          | Amount converted to USD.                   | Yes      |
 
-***
+### 5. FX (Forex)
 
+| Key             | Description                                | Required |
+| --------------- | ------------------------------------------ | -------- |
+| `account_code`  | Unique identifier for the trading account. | Yes      |
+| `currency_pair` | Currency pair                              | Yes      |
+| `contract_type` | FWD/SPOT                                   | Yes      |
+| `expiry`        | Maturity date of the instrument.           | Yes      |
+| `amount`        | Total amount                               | Yes      |
+
+---
 
 ## Notes
 
